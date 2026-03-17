@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<!-- saved from url=(0052)file:///C:/Users/PC/Desktop/detailed-portfolio.html# -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed Portfolio - Logo/Brand Designer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    padding: 20px;
+}
+
+.form-box {
+    max-width: 500px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background: #0a7cff;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #055fd1;
+}
+
+.result {
+    margin-top: 20px;
+    background: #eef3ff;
+    padding: 15px;
+    border-radius: 6px;
+}/* Smooth GPU motion */
+.section,
+.timeline-item,
+.info-section,
+.tool-group {
+    will-change: transform;
+    overflow: hidden;
+}
+
+/* Animated gradient border */
+.section::after,
+.timeline-item::after,
+.info-section::after,
+.tool-group::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(
+        120deg,
+        #29f3c3,
+        #7c7cff,
+        #ff5fd2,
+        #29f3c3
+    );
+    background-size: 300% 300%;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    animation: borderFlow 6s linear infinite;
+    z-index: -1;
+    border-radius: 14px;
+}
+
+@keyframes borderFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.section:hover::after,
+.timeline-item:hover::after,
+.info-section:hover::after,
+.tool-group:hover::after {
+    opacity: 1;
+}
+
+/* Micro-hover inner motion */
+.section > *,
+.timeline-item > *,
+.info-section > *,
+.tool-group > * {
+    transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.section:hover > *,
+.timeline-item:hover > *,
+.info-section:hover > *,
+.tool-group:hover > * {
+    transform: translateY(-2px);
+}
+
+/* Text accent on hover */
+.section:hover .section-title,
+.info-section:hover h3 {
+    color: #29f3c3;
+}
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.portfolio-card {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.portfolio-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.portfolio-card .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(18,18,18,0.65);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.portfolio-card:hover img {
+    transform: scale(1.12);
+}
+
+.portfolio-card:hover .overlay {
+    opacity: 1;
+}
+.section,
+.timeline-item,
+.info-section,
+.tool-group {
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.08),
+        rgba(255,255,255,0.02)
+    );
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255,255,255,0.12);
+}nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  padding: 15px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  z-index: 100;
+}
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover { color: #ffcc00; }
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 30px;
+}
+
+</style>
+  <!-- =======================================================
+  * Template Name: Portfolio
+  * Template URL: https://bootstrapmade.com/medinest-bootstrap-hospital-template/
+  * Updated: Jan 1 2026 with Bootstrap v5.3.7
+  * Author: samterrencekabatha.github.io
+  * License: https://samterrencekabatha.github.io/license/
+  ======================================================== -->
+</head>
+<body>
+
+    <!-- Navigation -->
+   <div class="container position-relative d-flex align-items-center justify-content-between">
+        
+
+        <nav id="navmenu" class="navmenu">
+          <a href="#">Resume</a>
+          <a href="#">Detailed Portfolio</a>
+          <a href="#">Socials</a>
+          <a href="#">Contact</a>
+          <a href="#">Tech Stack</a>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+      </div>
+
+    <!-- Page 1: CV/Resume (resembles first image) -->
+    <div id="page1" class="container">
+        <header>
+            <img src="https://via.placeholder.com/180" alt="Sunil Kumar" class="profile-img">
+            <div class="intro">
+                My name is Samuel Kimanthi Kabatha self-taught logo/brand designer with 4+ years of experience creating modern, clean, and minimal brands that make a lasting impression.
+            </div>
+            <div class="interests">
+                Interests: 🎮Gaming | 🎬Film Making | ✈️Traveling
+            </div>
+        </header>
+
+        <div class="container section-title aos-init aos-animate" data-aos="fade-up">
+      <div class="timeline-item section">
+                <div class="timeline-header">
+                    <span>Freelancer</span>
+                    <span>2025 - now</span>
+                </div>
+                <h2>Logo/Brand Designer</h2>
+                <ul>
+                    <li><p>Worked on diverse logo and brand identity projects.</p></li>
+                    <li><p>Collaborated with clients from multiple countries.</p></li>
+                    <li><p>Developed a versatile design skill set.</p></li>
+                    <li><p>Adapted to unique challenges and requirements.</p></li>
+                </ul>
+            </div>
+      </div>
+<div class="container section-title aos-init aos-animate" data-aos="fade-up">
+    <div class="timeline">
+            <div class="timeline-item section">
+                <div class="timeline-header">
+                    <span>Freelancer</span>
+                    <span>2025 - now</span>
+                </div>
+                <h2>Saloonist/Tattoo Designer</h2>
+                <ul>
+                    <li><p>Worked on diverse logo and brand identity projects.</p></li>
+                    <li><p>Collaborated with clients from multiple countries.</p></li>
+                    <li><p>Developed a versatile design skill set.</p></li>
+                    <li><p>Adapted to unique challenges and requirements.</p></li>
+                    <li><p>Winner street opinion poll tables for best popular tattoo designer</p></li>
+                </ul>
+            </div>
+
+            <div class="timeline-item section">
+                <div class="timeline-header">
+                    <span>Meetzed</span>
+                    <span>2020 - 2021</span>
+                </div>
+                <h2>Graphic Designer</h2>
+                <ul>
+                    <li><p>Collaboration: Supported Lead Designer on projects.</p></li>
+                    <li><p>Branding: Crafted unique brand identities.</p></li>
+                    <li><p>Tools: Used Illustrator, Photoshop &amp; InDesign.</p></li>
+                </ul>
+            </div>
+        </div></div>
+
+        <div class="container section-title aos-init aos-animate" data-aos="fade-up"></div><div class="tools">
+            <div class="tool-group section">
+                <div class="section-title"><h2>Design Tools</h2></div>
+                <div class="tool-icons">
+                <ul>
+                    <li><div class="tool-icon"><p>Ai</p></div></li>
+                    <li><div class="tool-icon"><p>Ps</p></div></li>
+                    <li><div class="tool-icon"><p>Id</p></div></li>
+                    <li><div class="tool-icon"><p>Xd</p></div></li>
+                </ul>
+                </div>
+            </div>
+
+            <div class="tool-group section">
+                <div class="section-title"><h2>Editing Tools</h2></div>
+                <div class="tool-icons">
+                <ul id="icons">
+                    <li id="ae"><div class="tool-icon"><p>Ae</p></div></li>
+                    <li id="pr"><div class="tool-icon"><p>Pr</p></div></li>
+                    <li id="dv"><div class="tool-icon"><p>DaVinci</p></div></li>
+                </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container section-title aos-init aos-animate" data-aos="fade-up">
+    <div class="section">
+            <div class="section-title"><h2>Languages</h2></div>
+            <div class="languages">
+                <ul id="languages">
+                    <li><span class="flag"><p>🇮🇳 Swahili</p></span></li>
+                    <li><span class="flag"><p>🇬🇧 English</p></span></li>
+                    <li><span class="flag"><p>🇺🇸 English</p></span></li>
+                </ul>
+               </div>
+            </div>
+        </div>
+
+        <div class="container section-title aos-init aos-animate" data-aos="fade-up">
+    <div class="section">
+            <div class="section-title"><h2>Portfolio</h2></div>
+            <div class="portfolio-links">
+                <a href="file:///C:/Users/PC/Desktop/detailed-portfolio.html#" class="portfolio-link">Behance</a>
+                <a href="file:///C:/Users/PC/Desktop/detailed-portfolio.html#" class="portfolio-link">Instagram</a>
+                <a href="file:///C:/Users/PC/Desktop/detailed-portfolio.html#" class="portfolio-link">YouTube</a>
+                <a href="file:///C:/Users/PC/Desktop/detailed-portfolio.html#" class="portfolio-link">Dribbble</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-section-title aos-init aos-animate" data-aos="fade-up" <="" div="">
+<div class="section details">
+            <div class="detail-item"><h2>Role</h2>Founder &amp; CEO|Software Engineer|Entrepreneur</div>
+            <div class="detail-item"><h2>Email</h2> samterrencekabatha.github.io</div>
+            <div class="detail-item"><h2>Vehicle Licence</h2><p>True</p></div>
+            <div class="detail-item">🎂 26 years</div>
+            <div class="detail-item">🌐 iamsamfreelancer.com</div>
+            <div class="detail-item">📞 +254 796 071 670</div>
+            <div class="detail-item">📍 Kenya</div>
+        </div></div>
+    </div>
+
+    <!-- Page 2: Detailed Portfolio (resembles second image - dark resume with sections) -->
+    <div id="page2" class="container page2">
+        <header>
+            <img src="https://via.placeholder.com/200" alt="Profile" class="profile-img">
+            
+                <div class="container section-title aos-init aos-animate" data-aos="fade-up"><h2>Samuel Kimanthi Kabatha</h2></div>
+                <p class="summary">
+                    // Collaboration on Logo/Brand Development, Modern &amp; Minimal Designs.<br>
+                    // Passionate about scalable digital products.<br>
+                    // Available for worldwide projects.
+                </p>
+            
+        </header>
+<div class="container section-title aos-init aos-animate" data-aos="fade-up">
+        <div class="info-grid">
+            <div class="info-section">
+                <h2>Personal Information</h2>
+                <ul id="personal data">
+                    <li><p>Role: Logo &amp; Brand Designer | Freelancer</p></li>
+                    <li><p>Email: samterrencekabatha.github.io</p></li>
+                    <li><p>Phone: +254 796 071 670</p></li>
+                    <li><p>Location: Nairobi, Kenya</p></li>
+                    <li><p>Age: 26</p></li>
+            </ul>
+            </div>
+
+            <div class="info-section">
+                <h2>Education</h2>
+                <ul id="education">
+                    <li><p>Bachelor's Degree in Computer Science MKSU Machakos, Kenya (2020-2025)</p></li>
+                    <li><p>Diploma Animation and Graphic Design Nairobi, Kenya (2019-20)</p></li>
+                        <li><p>Certificate in Documentation and Library Science Nanyuki, Kenya</p></li>
+                    <li><p>High School Humanities Nanyuki Cantonment, Kenya(2019)</p></li>
+                    <li><p>Middle School Humanities MKBS, Kenya(2015)</p></li>
+                </ul>
+            </div>
+
+            <div class="info-section">
+                <h2>Experience</h2>
+    <ul id="experience">
+        <li><p>Freelancer (2021-now): Logo/Brand Designer</p></li>
+        <li><p>Meetzed (2020-2021): Graphic Designer</p></li>
+    </ul>
+            </div>
+
+            <div class="info-section">
+                <h2>Tech Stack &amp; Tools</h2>
+                <ul id="tools">
+                    <li id="tech-stack"><p>Design: Illustrator, Photoshop, InDesign,XD</p></li>
+                    <li id="editing"><p>Editing: After Effects, Premiere Pro</p></li>
+                    <li id="platforms"><p>Platforms:Windows</p></li>
+                    <li id="languages"><p>C#,C++,Python,Java, &amp; JavaScript</p></li>
+                    <li id="till"><p>PHP,HTML,CSS3</p></li>
+                </ul>
+                
+                    <p></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<footer>
+  © 2026 Samuel Kabatha • Built with ❤️
+</footer>
+
+</body></html>
